@@ -1,0 +1,81 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #e0e5ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.age {
+  background: #e0e5ec;
+  padding: 40px 60px;
+  border-radius: 25px;
+  box-shadow:  20px 20px 60px #bebebe,
+               -20px -20px 60px #ffffff;
+  text-align: center;
+  width: 350px;
+}
+
+/* Heading */
+.age h1 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px;
+  text-shadow: 1px 1px 2px #fff;
+}
+
+/* Date Input */
+.age input[type="date"] {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  box-shadow: inset 6px 6px 12px #bebebe,
+              inset -6px -6px 12px #ffffff;
+  transition: all 0.3s ease;
+}
+
+.age input[type="date"]:focus {
+  box-shadow: inset 4px 4px 8px #bebebe,
+              inset -4px -4px 8px #ffffff;
+}
+
+/* Button */
+.age button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 16px;
+  color: #333;
+  background: #e0e5ec;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 6px 6px 12px #bebebe,
+              -6px -6px 12px #ffffff;
+  transition: all 0.3s ease;
+}
+
+.age button:hover {
+  box-shadow: inset 6px 6px 12px #bebebe,
+              inset -6px -6px 12px #ffffff;
+  color: #007bff;
+}
+
+/* Result Text */
+.age p {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  text-shadow: 1px 1px 2px #fff;
+}

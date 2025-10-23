@@ -1,0 +1,20 @@
+Three phases of life cycle Method:-
+1.Mounting -> Creation of components and inserting it into Dom.
+2.Updating -> Updating components(props And state).
+3.Unmounting -> Removing Components from DOM.
+
+Four Phases of Mounting
+1.Constructor() ->For Intialisation of sate and props.
+2.getDerivedStateFromProps() -> Modify sate on the Basis of props.
+3.render() -> For displaying Components to UI.
+4.componentDidMount() -> API calls/Side Effects.
+
+Five Phases of Updating
+1.getDerivedStateFromProps() -> Modify sate on the Basis of props.
+2.shouldComponentUpdate() -> Decides whether the component should.
+3.render() -> For displaying Components to UI.
+4.getSnapshotBeforeUdate() -> Cupture previous props or state just before updating./Data records previous props or state.
+5.componentDidUpdate() -> Called after the component update.
+
+One Phase of Unmounting
+1.componentsWillUnmount() -> 
